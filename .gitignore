@@ -1,5 +1,9 @@
 # [Root] Bin
+/.PREF
+/.PRIVATE
+/config.json
+
 /Bin/*
 !/Bin/README.txt
-/Private
+
 /Downloads
